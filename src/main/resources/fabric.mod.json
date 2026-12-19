@@ -3,7 +3,7 @@
 	"id": "iwastalking",
 	"version": "${version}",
 	"name": "IWasTalking",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Stops chat from being hidden automatically",
 	"authors": [
 		"Me!"
 	],
